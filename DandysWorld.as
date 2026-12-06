@@ -8,11 +8,11 @@
 	"compiled": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld/DandysWorld_exe.zip",
 	"compiled_beta": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld-beta/DandysWorld_exe.zip",
 	"devId": "97d5c0399c62354dca7624030478d2f2",
-	"sha256": "685c1e1f96b400721d69f2788232f9cd8e2216ba7654b3983a97af0fba565a3e",
+	"sha256": "b5cc0b5506d78299d20c6db2400948556c6422d1e754e9e904376419e2f5350d",
 	"sha256_assets": "01699781e6515bc2e64444c06319144e89773a75afdc4adc061a8d3f521a99cf",
 	"sha256_beta": "",
 	"sha256_source": "",
 	"source": "",
-	"version": "156",
+	"version": "157",
 	"version_beta": "107"
 }
