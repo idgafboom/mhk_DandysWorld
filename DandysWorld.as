@@ -4,15 +4,15 @@
 	"betaList": [
 		"a97cb60f8a0715c583c13bb9bc5d257f"
 	],
-	"changelog": "- Fixed Anti-Afk with roblox chat\n- Added Auto Walk feature",
+	"changelog": "- Fixed Anti-Afk with roblox chat\n- Added Auto Walk feature\n- Fixed password system",
 	"compiled": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld/DandysWorld_exe.zip",
 	"compiled_beta": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld-beta/DandysWorld_exe.zip",
 	"devId": "97d5c0399c62354dca7624030478d2f2",
-	"sha256": "17af7fd174eb85de29241829402ca00f3baab48683428858d459d7243ae0aa2a",
+	"sha256": "566a280abd979c4c5955f96e973b5d0f3328415b6b54cd97fe717fec3a4bda3a",
 	"sha256_assets": "01699781e6515bc2e64444c06319144e89773a75afdc4adc061a8d3f521a99cf",
 	"sha256_beta": "",
 	"sha256_source": "",
 	"source": "",
-	"version": "1.0.33",
+	"version": "1.0.34",
 	"version_beta": "107"
 }
