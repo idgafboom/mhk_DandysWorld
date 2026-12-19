@@ -8,13 +8,13 @@
     "compiled": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld/DandysWorld_exe.zip",
     "compiled_beta": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld-beta/DandysWorld_exe.zip",
     "devId": "97d5c0399c62354dca7624030478d2f2",
-    "sha256": "c185d483127962dc58a5dfc09de2c64658c09244308044be163910f5c32cff9a",
-    "sha256_assets": "6110b1da0f00e82f333a71d44170bcbaa1940d79b7cc67eec81a2c35014638fb",
+    "sha256": "be42f18dd0118e719878dcd1f4002b8561644bd070eb613718da992fc4582ba1",
+    "sha256_assets": "996a47cece2ab9cd3e700fb3d9204df36c19b11c0d298a97bf7bb0055bf54ca2",
     "sha256_beta": "",
     "sha256_source": "",
     "source": "",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "version_beta": "107",
-    "sig": "UFZeELbO5FmhlGrOgs+nYMfPPHbpVUF7jHEVmcsn8QPvqO13XfBRCzXJFTGrlwfgcmKSBGYpA3/XrjDOOo+Q2g==",
+    "sig": "kugtfx7Ij/WLgEPe7IJUqHupzbYks+njyDgRb5RgwD+Jai4vGf29xrgUu7tEBp3xzfp3Zsy6pUtixK/1lQYmjw==",
     "licenseKey": "KVLdZ+DmIwQ8LuKNwZhsXCoozUb/kvFsTMTw9kErpOTiFdb0BfgDz2Kxxm1nuvzWhTsHU4lJKlHlfOXLWtAw5Q=="
 }
