@@ -4,17 +4,17 @@
     "betaList": [
         "a97cb60f8a0715c583c13bb9bc5d257f"
     ],
-    "changelog": "- Minor fixes to controller mode",
+    "changelog": "- Minor fixes to controller mode\n- Fixed bugs with skill checks (maybe)",
     "compiled": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld/DandysWorld_exe.zip",
     "compiled_beta": "https://github.com/idgafboom/mhk_DandysWorld/releases/download/DandysWorld-beta/DandysWorld_exe.zip",
     "devId": "97d5c0399c62354dca7624030478d2f2",
-    "sha256": "cbbe83ebfc7247e6f9823afcf12b3edce59c0fef6d46ab2a2fcb39e7c976b8a9",
-    "sha256_assets": "910951afa08839e26e1447850c47f0238720fc8771df1abf4020a5891e2f8ee4",
+    "sha256": "dcd4d8bea04eff59eb974a6411c951cf5a20a8817c23898a8af2af624d137361",
+    "sha256_assets": "2f753e8bcda622f19d80ac5ecd8a43f2836ddeaffc33809c2cecd0ccb076a229",
     "sha256_beta": "",
     "sha256_source": "",
     "source": "",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "version_beta": "107",
-    "sig": "wLWuWzOwao0X0rotgR5wrnaLOg8/izrHpe8sWTmuv4wiOjbBUtW1fvXD/nWGJnXNJ78dJVfbEb09t2ugMkltPw==",
+    "sig": "yLZk4SjpAuGKDQ+f/uNVA2BNUiJwXCfsTmesk1ee3bs8Uwk9Wzm49m0Q1UbyQrBajaKYPCUgp0zJ2TSnvuvCYg==",
     "licenseKey": "KVLdZ+DmIwQ8LuKNwZhsXCoozUb/kvFsTMTw9kErpOTiFdb0BfgDz2Kxxm1nuvzWhTsHU4lJKlHlfOXLWtAw5Q=="
 }
